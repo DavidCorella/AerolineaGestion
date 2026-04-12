@@ -1,0 +1,36 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model GestionAerolinea.Model.Aerolinea
+
+<div class="container mt-4">
+    <div class="card border-danger shadow">
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">¿Confirmar eliminación de Aerolínea?</h4>
+        </div>
+        <div class="card-body">
+            <p class="text-muted">Estás a punto de eliminar permanentemente el siguiente registro:</p>
+            <hr />
+            <dl class="row">
+                <dt class="col-sm-4">Nombre:</dt>
+                <dd class="col-sm-8 text-danger fw-bold">@Model.NombreAerolinea</dd>
+
+                <dt class="col-sm-4">País:</dt>
+                <dd class="col-sm-8">@Model.PaisOrigen</dd>
+
+                <dt class="col-sm-4">Fundación:</dt>
+                <dd class="col-sm-8">@Model.FechaFundacion.ToShortDateString()</dd>
+            </dl>
+
+            <form asp-action="Eliminar" method="post">
+                <input type="hidden" asp-for="IdAerolinea" />
+                <div class="mt-4 d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+                    <button type="submit" class="btn btn-danger px-4">Eliminar Definitivamente</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

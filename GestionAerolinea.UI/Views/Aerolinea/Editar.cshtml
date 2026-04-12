@@ -1,0 +1,43 @@
+﻿@model GestionAerolinea.Model.Aerolinea
+
+<div class="container mt-4">
+    <div class="card shadow border-0">
+        <div class="card-header bg-warning text-dark">
+            <h4 class="mb-0">Actualizar Aerolínea</h4>
+        </div>
+        <div class="card-body bg-light">
+            <form asp-action="Editar" method="post">
+                @* Campo oculto para mantener el ID *@
+                <input type="hidden" asp-for="IdAerolinea" />
+
+                <div class="mb-3">
+                    <label class="form-label">Nombre de la Aerolínea</label>
+                    <input asp-for="NombreAerolinea" class="form-control" />
+                    <span asp-validation-for="NombreAerolinea" class="text-danger"></span>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">País de Origen</label>
+                        <input asp-for="PaisOrigen" class="form-control" />
+                        <span asp-validation-for="PaisOrigen" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Fecha de Fundación</label>
+                        <input asp-for="FechaFundacion" type="date" class="form-control" />
+                    </div>
+                </div>
+
+                <div class="form-check mb-4">
+                    <input asp-for="Activo" type="checkbox" class="form-check-input" />
+                    <label class="form-check-label">Aerolínea Activa</label>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+                    <button type="submit" class="btn btn-warning">Guardar Cambios</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

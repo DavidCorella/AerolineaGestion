@@ -1,0 +1,37 @@
+﻿@model IEnumerable<GestionAerolinea.Model.Propietario>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h3>Listado de Propietarios</h3>
+        <a asp-action="Crear" class="btn btn-primary">Registrar Nuevo</a>
+    </div>
+
+    <table class="table table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Nombre Completo</th>
+                <th>Cédula</th>
+                <th>Tipo</th>
+                <th>Teléfono</th>
+                <th class="text-center">Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td class="fw-bold">@item.IdPropietario</td>
+                    <td>@item.NombreCompleto</td>
+                    <td>@item.Cedula</td>
+                    <td>@item.TipoPersona</td>
+                    <td>@item.Telefono</td>
+                    <td class="text-center">
+                        <a asp-action="Editar" asp-route-id="@item.IdPropietario" class="btn btn-warning btn-sm">Editar</a>
+                        <a asp-action="Eliminar" asp-route-id="@item.IdPropietario" class="btn btn-danger btn-sm">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,31 @@
+﻿@model GestionAerolinea.Model.Propietario
+
+<div class="container mt-4">
+    <div class="card border-danger shadow">
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">¿Confirmar eliminación de Propietario?</h4>
+        </div>
+        <div class="card-body">
+            <p class="text-muted">Se eliminarán todos los datos asociados a este propietario:</p>
+            <hr />
+            <dl class="row">
+                <dt class="col-sm-4">Nombre Completo:</dt>
+                <dd class="col-sm-8 text-danger fw-bold">@Model.NombreCompleto</dd>
+
+                <dt class="col-sm-4">Cédula:</dt>
+                <dd class="col-sm-8">@Model.Cedula</dd>
+
+                <dt class="col-sm-4">Teléfono:</dt>
+                <dd class="col-sm-8">@Model.Telefono</dd>
+            </dl>
+
+            <form asp-action="Eliminar" method="post">
+                <input type="hidden" asp-for="IdPropietario" />
+                <div class="mt-4 d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+                    <button type="submit" class="btn btn-danger px-4">Confirmar Eliminación</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

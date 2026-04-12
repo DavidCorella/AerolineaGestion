@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Menú Principal";
+}
+
+<div class="container mt-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-primary">Sistema de Gestión Aeronáutica</h1>
+        <p class="lead text-muted">Seleccione un módulo para comenzar a administrar la flota y el personal.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+            <div class="card h-100 shadow border-0 hover-shadow" style="transition: 0.3s;">
+                <div class="card-body text-center p-4">
+                    <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                        <i class="fas fa-plane fa-2x"></i>
+                    </div>
+                    <h4 class="card-title">Gestión de Aviones</h4>
+                    <p class="card-text text-muted">Control de matrículas, modelos, capacidades y horas de vuelo de la flota.</p>
+                    <a asp-controller="Avion" asp-action="Index" class="btn btn-primary w-100 mt-3">Ver Aeronaves</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow border-0 hover-shadow" style="transition: 0.3s;">
+                <div class="card-body text-center p-4">
+                    <div class="bg-success text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                        <i class="fas fa-building fa-2x"></i>
+                    </div>
+                    <h4 class="card-title">Aerolíneas</h4>
+                    <p class="card-text text-muted">Registro de empresas, países de origen y fechas de fundación.</p>
+                    <a asp-controller="Aerolinea" asp-action="Index" class="btn btn-success w-100 mt-3">Ver Aerolíneas</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow border-0 hover-shadow" style="transition: 0.3s;">
+                <div class="card-body text-center p-4">
+                    <div class="bg-info text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                        <i class="fas fa-user-tie fa-2x"></i>
+                    </div>
+                    <h4 class="card-title">Propietarios</h4>
+                    <p class="card-text text-muted">Administración de dueños legales, cédulas y datos de contacto.</p>
+                    <a asp-controller="Propietario" asp-action="Index" class="btn btn-info text-white w-100 mt-3">Ver Propietarios</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-shadow:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important;
+    }
+</style>

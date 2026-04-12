@@ -1,0 +1,9 @@
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.UI.exe
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.UI.dll
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.UI.deps.json
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.UI.runtimeconfig.json
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.UI.pdb
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.Model.dll
+C:\Users\David\Source\Repos\GesAerolinea\GestionAerolinea.UI\obj\Release\net8.0\PubTmp\Out\GestionAerolinea.Model.pdb

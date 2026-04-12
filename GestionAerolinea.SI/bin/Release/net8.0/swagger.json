@@ -1,0 +1,496 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "GestionAerolinea.SI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Aerolineas": {
+      "get": {
+        "tags": [
+          "Aerolineas"
+        ],
+        "produces": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/Aerolinea"
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Aerolineas"
+        ],
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "parameters": [
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "$ref": "#/definitions/Aerolinea"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Aerolineas/{id}": {
+      "get": {
+        "tags": [
+          "Aerolineas"
+        ],
+        "produces": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/Aerolinea"
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Aerolineas"
+        ],
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "$ref": "#/definitions/Aerolinea"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Aerolineas"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Aviones": {
+      "get": {
+        "tags": [
+          "Aviones"
+        ],
+        "produces": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/Avion"
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Aviones"
+        ],
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "parameters": [
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "$ref": "#/definitions/Avion"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Aviones/{id}": {
+      "get": {
+        "tags": [
+          "Aviones"
+        ],
+        "produces": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/Avion"
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Aviones"
+        ],
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "$ref": "#/definitions/Avion"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Aviones"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Propietarios": {
+      "get": {
+        "tags": [
+          "Propietarios"
+        ],
+        "produces": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/Propietario"
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Propietarios"
+        ],
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "parameters": [
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "$ref": "#/definitions/Propietario"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Propietarios/{id}": {
+      "get": {
+        "tags": [
+          "Propietarios"
+        ],
+        "produces": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "$ref": "#/definitions/Propietario"
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Propietarios"
+        ],
+        "consumes": [
+          "application/json",
+          "text/json",
+          "application/*+json"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "in": "body",
+            "name": "body",
+            "schema": {
+              "$ref": "#/definitions/Propietario"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Propietarios"
+        ],
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "Aerolinea": {
+      "required": [
+        "activo",
+        "fechaFundacion",
+        "nombreAerolinea",
+        "paisOrigen"
+      ],
+      "type": "object",
+      "properties": {
+        "idAerolinea": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "nombreAerolinea": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "paisOrigen": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "fechaFundacion": {
+          "format": "date",
+          "type": "string"
+        },
+        "activo": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Avion": {
+      "required": [
+        "capacidad",
+        "horasVuelo",
+        "idAerolinea",
+        "idPropietario",
+        "matricula",
+        "modelo"
+      ],
+      "type": "object",
+      "properties": {
+        "idAvion": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "matricula": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "modelo": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "capacidad": {
+          "format": "int32",
+          "maximum": 1000,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "horasVuelo": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "idPropietario": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "idAerolinea": {
+          "format": "int32",
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Propietario": {
+      "required": [
+        "cedula",
+        "nombreCompleto",
+        "telefono",
+        "tipoPersona"
+      ],
+      "type": "object",
+      "properties": {
+        "idPropietario": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "nombreCompleto": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "tipoPersona": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "cedula": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "telefono": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

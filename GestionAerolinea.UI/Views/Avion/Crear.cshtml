@@ -1,0 +1,17 @@
+﻿@model GestionAerolinea.Model.Avion
+<div class="container mt-4">
+    <form asp-action="Crear" method="post" class="card p-4 shadow">
+        <h4>Registrar Avión</h4>
+        <div class="mb-3"><label>Matrícula</label><input asp-for="Matricula" class="form-control" /></div>
+        <div class="mb-3"><label>Modelo</label><input asp-for="Modelo" class="form-control" /></div>
+        <div class="row">
+            <div class="col"><label>Capacidad</label><input asp-for="Capacidad" class="form-control" /></div>
+            <div class="col"><label>Horas Vuelo</label><input asp-for="HorasVuelo" class="form-control" /></div>
+        </div>
+        <div class="row mt-3">
+            <div class="col"><label>ID Aerolínea</label><input asp-for="IdAerolinea" class="form-control" /></div>
+            <div class="col"><label>ID Propietario</label><input asp-for="IdPropietario" class="form-control" /></div>
+        </div>
+        <button type="submit" class="btn btn-primary mt-4">Guardar</button>
+    </form>
+</div>

@@ -1,0 +1,48 @@
+﻿@model GestionAerolinea.Model.Propietario
+
+<div class="container mt-4">
+    <div class="card shadow border-0">
+        <div class="card-header bg-warning text-dark">
+            <h4 class="mb-0">Actualizar Datos del Propietario</h4>
+        </div>
+        <div class="card-body bg-light">
+            <form asp-action="Editar" method="post">
+                @* Importante: Campo oculto para el ID *@
+                <input type="hidden" asp-for="IdPropietario" />
+
+                <div class="mb-3">
+                    <label class="form-label">Nombre Completo</label>
+                    <input asp-for="NombreCompleto" class="form-control" />
+                    <span asp-validation-for="NombreCompleto" class="text-danger"></span>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Cédula / ID</label>
+                        <input asp-for="Cedula" class="form-control" />
+                        <span asp-validation-for="Cedula" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Tipo de Persona</label>
+                        <select asp-for="TipoPersona" class="form-select">
+                            <option value="Física">Física</option>
+                            <option value="Jurídica">Jurídica</option>
+                        </select>
+                        <span asp-validation-for="TipoPersona" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Teléfono</label>
+                    <input asp-for="Telefono" class="form-control" />
+                    <span asp-validation-for="Telefono" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex justify-content-between mt-4">
+                    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+                    <button type="submit" class="btn btn-warning px-4">Actualizar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

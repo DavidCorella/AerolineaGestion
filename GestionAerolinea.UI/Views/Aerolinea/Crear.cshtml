@@ -1,0 +1,28 @@
+﻿@model GestionAerolinea.Model.Aerolinea
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-success text-white"><h4>Nueva Aerolínea</h4></div>
+        <div class="card-body">
+            <form asp-action="Crear" method="post">
+                <div class="mb-3">
+                    <label>Nombre Aerolínea</label>
+                    <input asp-for="NombreAerolinea" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label>País</label>
+                    <input asp-for="PaisOrigen" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label>Fecha Fundación</label>
+                    <input asp-for="FechaFundacion" type="date" class="form-control" />
+                </div>
+                <div class="form-check mb-3">
+                    <input asp-for="Activo" type="checkbox" class="form-check-input" />
+                    <label class="form-check-label">¿Está Activa?</label>
+                </div>
+                <button type="submit" class="btn btn-success">Guardar</button>
+                <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+            </form>
+        </div>
+    </div>
+</div>

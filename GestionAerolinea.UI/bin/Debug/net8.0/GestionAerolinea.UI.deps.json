@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GestionAerolinea.UI/1.0.0": {
+        "dependencies": {
+          "GestionAerolinea.Model": "1.0.0"
+        },
+        "runtime": {
+          "GestionAerolinea.UI.dll": {}
+        }
+      },
+      "GestionAerolinea.Model/1.0.0": {
+        "runtime": {
+          "GestionAerolinea.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GestionAerolinea.UI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GestionAerolinea.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

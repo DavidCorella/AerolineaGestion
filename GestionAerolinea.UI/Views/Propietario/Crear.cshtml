@@ -1,0 +1,39 @@
+﻿@model GestionAerolinea.Model.Propietario
+
+<div class="container mt-4">
+    <div class="card shadow border-0">
+        <div class="card-header bg-dark text-white">
+            <h4 class="mb-0">Registro de Propietario</h4>
+        </div>
+        <div class="card-body bg-light">
+            <form asp-action="Crear" method="post">
+                <div class="mb-3">
+                    <label class="form-label">Nombre Completo</label>
+                    <input asp-for="NombreCompleto" class="form-control" />
+                    <span asp-validation-for="NombreCompleto" class="text-danger"></span>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Cédula</label>
+                        <input asp-for="Cedula" class="form-control" />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Tipo Persona</label>
+                        <select asp-for="TipoPersona" class="form-select">
+                            <option value="Física">Física</option>
+                            <option value="Jurídica">Jurídica</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Teléfono</label>
+                    <input asp-for="Telefono" class="form-control" />
+                </div>
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-dark">Guardar</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary">Volver</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
