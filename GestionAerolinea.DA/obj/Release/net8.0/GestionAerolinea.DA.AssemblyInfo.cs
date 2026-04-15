@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionAerolinea.DA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4552c6f8328bbbc38b4f5aeaec539e969f1dda56")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2946c99af26f4165d4393bf7c41782b133c86e41")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionAerolinea.DA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionAerolinea.DA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

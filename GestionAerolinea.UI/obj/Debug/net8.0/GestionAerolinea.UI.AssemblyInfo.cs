@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionAerolinea.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+418f0b0d9f0783a7a03005bde5b61da1014b0371")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2946c99af26f4165d4393bf7c41782b133c86e41")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionAerolinea.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionAerolinea.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
